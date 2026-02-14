@@ -14,11 +14,13 @@ const GROWTH_CLICKS = 10
 const NO_BUTTON_BASE_WIDTH = 150
 const NO_BUTTON_BASE_HEIGHT = 58
 
+const IMAGE_BASE = `${import.meta.env.BASE_URL}imagek/`
+
 const QUESTION_IMAGES = Array.from(
   { length: TOTAL_NO_CLICKS },
-  (_, index) => `/imagek/image${(index % 4) + 1}.png`,
+  (_, index) => `${IMAGE_BASE}image${(index % 4) + 1}.png`,
 )
-const YES_IMAGE = '/imagek/imageyes.png'
+const YES_IMAGE = `${IMAGE_BASE}imageyes.png`
 
 const NO_LINES = [
   'Yahh... mochi nggak sayang ai?',
@@ -299,3 +301,4 @@ function App() {
 }
 
 export default App
+
